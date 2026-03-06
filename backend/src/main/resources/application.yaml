@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: GestionUniversite
+    jwt:
+      secret: secretKeyLKJLSKDF8KL_LKJLKMQSDFJ_LKJQSDKLMFJALKSJDFSDFKLJ
+      expiration: 3600000
+  profiles:
+     active: dev
+server:
+      port: 8080

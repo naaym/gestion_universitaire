@@ -1,0 +1,9 @@
+﻿D:\spring boot\gestion_universitaire\src\main\java\com\iheb\gestion_universite\acadmeic_level\AcademicLevelEntity.java
+D:\spring boot\gestion_universitaire\src\main\java\com\iheb\gestion_universite\department\DepartmentEntity.java
+D:\spring boot\gestion_universitaire\src\main\java\com\iheb\gestion_universite\group\GroupEntity.java
+D:\spring boot\gestion_universitaire\src\main\java\com\iheb\gestion_universite\role\RoleEntity.java
+D:\spring boot\gestion_universitaire\src\main\java\com\iheb\gestion_universite\speciality\SpecialityEntity.java
+D:\spring boot\gestion_universitaire\src\main\java\com\iheb\gestion_universite\student\StudentEntity.java
+D:\spring boot\gestion_universitaire\src\main\java\com\iheb\gestion_universite\subject\SubjectEntity.java
+D:\spring boot\gestion_universitaire\src\main\java\com\iheb\gestion_universite\teacher\TeacherEntity.java
+D:\spring boot\gestion_universitaire\src\main\java\com\iheb\gestion_universite\user\UserEntity.java

@@ -1,0 +1,52 @@
+package com.iheb.gestion_universite.student;
+
+
+import com.fasterxml.jackson.annotation.JsonIgnore;
+import com.iheb.gestion_universite.enrollment.EnrollmentEntity;
+import com.iheb.gestion_universite.group.GroupEntity;
+import com.iheb.gestion_universite.user.UserEntity;
+import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.Setter;
+
+import java.time.Instant;
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
+
+@Getter
+@Setter
+@Entity
+@Table(name = "students")
+public class StudentEntity {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    private String matricule;
+
+    private String firstName;
+
+    private String lastName;
+
+    private String gender;
+
+    @Column(unique = true)
+    private String cin;
+
+    private String phone;
+
+    @OneToOne(cascade = {CascadeType.PERSIST, CascadeType.MERGE})
+    @JoinColumn(name = "user_id")
+    private UserEntity user;
+@JsonIgnore
+    @OneToMany(mappedBy = "student" ,cascade = {CascadeType.PERSIST, CascadeType.MERGE})
+    private List<EnrollmentEntity> enrollments = new ArrayList<>();
+
+    private LocalDate enrollmentDate; // date elli 3mal feha etudiant inscrit fel fac
+
+    private Instant createdAt = Instant.now();
+
+
+}
